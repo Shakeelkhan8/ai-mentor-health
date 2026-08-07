@@ -87,7 +87,7 @@ class MainController extends Controller
             ],
             'headers' => [
                 'x-rapidapi-host' => 'maps-data.p.rapidapi.com',
-                'x-rapidapi-key' => 'REMOVED_RAPIDAPI_KEY',
+                'x-rapidapi-key' => env('RAPIDAPI_KEY'),
             ],
         ]);
 
